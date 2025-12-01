@@ -3,6 +3,5 @@ def longueur_dernier_mot(s: str) -> int:
     if not mots:
         return 0
     return len(mots[-1])
-print(longueur_dernier_mot("Bonjour tout le monde"))  # Affiche 6
-print(longueur_dernier_mot("   Python  "))           # Affiche 6
-print(longueur_dernier_mot(" "))   
+s = input("Entrez un un texte : ")
+print(longueur_dernier_mot(s))        

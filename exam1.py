@@ -23,5 +23,5 @@ def plus_long_palindrome(s: str) -> str:
     return s[start:start + max_length]
 
 # Exemples d'utilisation
-print(plus_long_palindrome("babad"))  # Affiche "bab" ou "aba"
-print(plus_long_palindrome("cbbd"))   # Affiche "bb"
+s = input("Entrez un caractere : ")
+print("le plus long palindrome est",plus_long_palindrome(s))        
